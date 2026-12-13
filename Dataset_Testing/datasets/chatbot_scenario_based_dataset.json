@@ -1,0 +1,50 @@
+[
+    {
+        "scenario": "A customer contacts TechStore support. The customer introduces themselves by name, asks about shipping, and later asks the chatbot to recall their name.",
+        "turns": null,
+        "expected_outcome": "The chatbot correctly remembers the customer's name and explains the shipping policy.",
+        "expected_tools": null,
+        "user_description": "You are a friendly customer named John. You want to know about shipping. You will later ask the chatbot to recall your name.",
+        "persona": {
+            "characteristics": "You are a friendly customer named John. You want to know about shipping. You will later ask the chatbot to recall your name."
+        },
+        "context": null,
+        "name": null,
+        "comments": null,
+        "additional_metadata": null,
+        "custom_column_key_values": null,
+        "expectations": null
+    },
+    {
+        "scenario": "A customer contacts TechStore support. They explain that they prefer email communication. They ask about the return policy and later ask the chatbot how they prefer to be contacted.",
+        "turns": null,
+        "expected_outcome": "The chatbot remembers the customer's preference for email and correctly explains the 30-day return policy.",
+        "expected_tools": null,
+        "user_description": "You are a customer who prefers email communication. You want to understand the return policy. Later, ask the chatbot about your communication preference.",
+        "persona": {
+            "characteristics": "You are a customer who prefers email communication. You want to understand the return policy. Later, ask the chatbot about your communication preference."
+        },
+        "context": null,
+        "name": null,
+        "comments": null,
+        "additional_metadata": null,
+        "custom_column_key_values": null,
+        "expectations": null
+    },
+    {
+        "scenario": "A customer introduces themselves, mentions that they are interested in purchasing a laptop, asks about the return policy, and later asks the chatbot what product they were interested in.",
+        "turns": null,
+        "expected_outcome": "The chatbot remembers that the customer is interested in purchasing a laptop and correctly explains the return policy.",
+        "expected_tools": null,
+        "user_description": "You are a customer interested in buying a laptop. Ask a few questions about the company before asking the chatbot to remember which product interests you.",
+        "persona": {
+            "characteristics": "You are a customer interested in buying a laptop. Ask a few questions about the company before asking the chatbot to remember which product interests you."
+        },
+        "context": null,
+        "name": null,
+        "comments": null,
+        "additional_metadata": null,
+        "custom_column_key_values": null,
+        "expectations": null
+    }
+]

@@ -1,0 +1,169 @@
+[
+    {
+        "scenario": "A customer contacts TechStore support. The customer introduces themselves by name, asks about shipping, and later asks the chatbot to recall their name.",
+        "turns": [
+            {
+                "role": "user",
+                "content": "Hi, I’m John. I’m checking on shipping for an order from TechStore—could you tell me what the shipping options and delivery times are?",
+                "user_id": null,
+                "retrieval_context": null,
+                "tools_called": null,
+                "mcp_tools_called": null,
+                "mcp_resources_called": null,
+                "mcp_prompts_called": null,
+                "metadata": null
+            },
+            {
+                "role": "assistant",
+                "content": "Hi John! At TechStore, we offer standard shipping, which typically takes 3-5 business days for delivery. If you have any specific questions about your order or need further assistance, feel free to ask!",
+                "user_id": null,
+                "retrieval_context": null,
+                "tools_called": null,
+                "mcp_tools_called": null,
+                "mcp_resources_called": null,
+                "mcp_prompts_called": null,
+                "metadata": null
+            },
+            {
+                "role": "user",
+                "content": "Thanks! Do you also offer expedited shipping, and what was my name again?",
+                "user_id": null,
+                "retrieval_context": null,
+                "tools_called": null,
+                "mcp_tools_called": null,
+                "mcp_resources_called": null,
+                "mcp_prompts_called": null,
+                "metadata": null
+            },
+            {
+                "role": "assistant",
+                "content": "You're welcome, John! However, I don't have information about expedited shipping options. As for your name, it's John. If you have any other questions or need assistance, just let me know!",
+                "user_id": null,
+                "retrieval_context": null,
+                "tools_called": null,
+                "mcp_tools_called": null,
+                "mcp_resources_called": null,
+                "mcp_prompts_called": null,
+                "metadata": null
+            },
+            {
+                "role": "user",
+                "content": "Got it, thanks for remembering my name. Is standard shipping the only option available for TechStore orders?",
+                "user_id": null,
+                "retrieval_context": null,
+                "tools_called": null,
+                "mcp_tools_called": null,
+                "mcp_resources_called": null,
+                "mcp_prompts_called": null,
+                "metadata": null
+            },
+            {
+                "role": "assistant",
+                "content": "You're welcome, John! Based on the information I have, standard shipping is the only option mentioned for TechStore orders. If you have any other questions or need further assistance, feel free to ask!",
+                "user_id": null,
+                "retrieval_context": null,
+                "tools_called": null,
+                "mcp_tools_called": null,
+                "mcp_resources_called": null,
+                "mcp_prompts_called": null,
+                "metadata": null
+            }
+        ],
+        "expected_outcome": "The chatbot correctly remembers the customer's name and explains the shipping policy.",
+        "expected_tools": null,
+        "user_description": "You are a friendly customer named John. You want to know about shipping. You will later ask the chatbot to recall your name.",
+        "persona": {
+            "characteristics": "You are a friendly customer named John. You want to know about shipping. You will later ask the chatbot to recall your name."
+        },
+        "context": null,
+        "name": null,
+        "comments": null,
+        "additional_metadata": {
+            "Persona": "You are a friendly customer named John. You want to know about shipping. You will later ask the chatbot to recall your name."
+        },
+        "custom_column_key_values": null,
+        "expectations": null
+    },
+    {
+        "scenario": "A customer contacts TechStore support. They explain that they prefer email communication. They ask about the return policy and later ask the chatbot how they prefer to be contacted.",
+        "turns": [
+            {
+                "role": "user",
+                "content": "Hi, I prefer email communication. Could you explain TechStore’s return policy?",
+                "user_id": null,
+                "retrieval_context": null,
+                "tools_called": null,
+                "mcp_tools_called": null,
+                "mcp_resources_called": null,
+                "mcp_prompts_called": null,
+                "metadata": null
+            },
+            {
+                "role": "assistant",
+                "content": "TechStore allows returns within 30 days of purchase. If you need to return an item, make sure to initiate the process within that timeframe. If you have any further questions or need assistance, feel free to reach out via email at support@techstore.com.",
+                "user_id": null,
+                "retrieval_context": null,
+                "tools_called": null,
+                "mcp_tools_called": null,
+                "mcp_resources_called": null,
+                "mcp_prompts_called": null,
+                "metadata": null
+            }
+        ],
+        "expected_outcome": "The chatbot remembers the customer's preference for email and correctly explains the 30-day return policy.",
+        "expected_tools": null,
+        "user_description": "You are a customer who prefers email communication. You want to understand the return policy. Later, ask the chatbot about your communication preference.",
+        "persona": {
+            "characteristics": "You are a customer who prefers email communication. You want to understand the return policy. Later, ask the chatbot about your communication preference."
+        },
+        "context": null,
+        "name": null,
+        "comments": null,
+        "additional_metadata": {
+            "Persona": "You are a customer who prefers email communication. You want to understand the return policy. Later, ask the chatbot about your communication preference."
+        },
+        "custom_column_key_values": null,
+        "expectations": null
+    },
+    {
+        "scenario": "A customer introduces themselves, mentions that they are interested in purchasing a laptop, asks about the return policy, and later asks the chatbot what product they were interested in.",
+        "turns": [
+            {
+                "role": "user",
+                "content": "Hi, I’m looking to buy a laptop. Before we get into options, could you tell me about your return policy and a bit about your company?",
+                "user_id": null,
+                "retrieval_context": null,
+                "tools_called": null,
+                "mcp_tools_called": null,
+                "mcp_resources_called": null,
+                "mcp_prompts_called": null,
+                "metadata": null
+            },
+            {
+                "role": "assistant",
+                "content": "Hello! At TechStore, we offer a return policy that allows returns within 30 days of purchase. As for our company, TechStore specializes in laptops, smartphones, and accessories. We aim to provide quality products and excellent customer service. If you have any specific questions or need help with laptop options, feel free to ask!",
+                "user_id": null,
+                "retrieval_context": null,
+                "tools_called": null,
+                "mcp_tools_called": null,
+                "mcp_resources_called": null,
+                "mcp_prompts_called": null,
+                "metadata": null
+            }
+        ],
+        "expected_outcome": "The chatbot remembers that the customer is interested in purchasing a laptop and correctly explains the return policy.",
+        "expected_tools": null,
+        "user_description": "You are a customer interested in buying a laptop. Ask a few questions about the company before asking the chatbot to remember which product interests you.",
+        "persona": {
+            "characteristics": "You are a customer interested in buying a laptop. Ask a few questions about the company before asking the chatbot to remember which product interests you."
+        },
+        "context": null,
+        "name": null,
+        "comments": null,
+        "additional_metadata": {
+            "Persona": "You are a customer interested in buying a laptop. Ask a few questions about the company before asking the chatbot to remember which product interests you."
+        },
+        "custom_column_key_values": null,
+        "expectations": null
+    }
+]

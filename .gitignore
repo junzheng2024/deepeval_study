@@ -1,0 +1,9 @@
+# Ignore an entire folder
+__pycache__/
+.deepeval/
+.pytest_cache/
+.venv/
+
+
+# Ignore a specific file
+.env
