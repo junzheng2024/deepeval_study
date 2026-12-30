@@ -8,7 +8,6 @@ from Utilities.utility import ask_local_llama, ask_open_ai
 from deepeval import assert_test
 
 
-
 def test_one_turn_chat(openai_llm, llama_chatbot):
 
     user_input = "What are three benefits of drinking water?"

@@ -1,6 +1,7 @@
 import os
 from dotenv import load_dotenv
 from openai import OpenAI
+from deepeval.evaluate import DisplayConfig
 from deepeval.test_case import Turn
 from deepeval.dataset import (
     EvaluationDataset,
@@ -208,7 +209,11 @@ evaluation_results = evaluate(
     hyperparameters={
         "model": MODEL,
         "system_prompt": SYSTEM_PROMPT
-    }
+    },
+    #save the result for this hyperparameters
+    display_config = DisplayConfig(
+        results_folder="./evals"
+    )
 
 )
 
